@@ -14,4 +14,4 @@ accessibility, privacy protection, and educational use.
 
 ## Contact
 
-For inquiries, contact: **[YOUR_CONTACT_EMAIL]**
+For inquiries, contact: **spinmove.cc+ezmockgeo@gmail.com**
