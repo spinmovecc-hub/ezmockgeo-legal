@@ -1,56 +1,74 @@
 # Privacy Policy / 隱私權政策
 
-**Effective date / 生效日期:** May 15, 2026 / 2026 年 5 月 15 日
+**Effective date / 生效日期:** July 14, 2026 / 2026 年 7 月 14 日
 
 ---
 
 ## English
 
 ### 1. Introduction
-This Privacy Policy describes how **EzMockGeo** ("the App", "we", "us") handles information when you use our Android application. We are committed to protecting your privacy. By using the App, you agree to the practices described below.
+This Privacy Policy describes how **EzMockGeo** ("the App", "we", "us") handles information when you use our Android application. We are committed to collecting as little data as possible and being transparent about what we do collect. By using the App, you agree to the practices described below.
 
 ### 2. Information We Collect
 
-**Device location (real GPS).** The App reads your device's real location *only on your device* to center the map on your current position. This data is **not transmitted, stored, or shared** by us.
+**Device location (real GPS).** The App reads your device's real location *only on your device* to center the map on your current position. Your real GPS location is **not transmitted, stored, or shared** by us.
 
-**Locations you select or search.** When you type an address or coordinates into the search bar, your input is sent to the **Google Maps Geocoding API** to convert it to a location. This is processed by Google under their own privacy policy.
+**Mock location coordinates.** The coordinates you choose to simulate are applied **locally on your device** to provide a mock location to other apps. Your saved routes, recent points, and preferences are stored **only on your device** and are removed when you uninstall the App.
 
-**Mock location coordinates.** Coordinates you choose to mock are used **only locally on your device** to simulate location for other apps. They are not transmitted to us.
+**Address search.** When you search for an address, the lookup is performed by your device's **built-in Android geocoder** (a Google Play Services system feature). We do not receive your search text.
 
-**We do not operate any server.** The App has no backend; we do not collect any personal data on our infrastructure.
+**Premium route planning and place suggestions.** When you use premium features that require map data — real-road route planning, path shapes, elevation, or place-name autocomplete — the coordinates or place text you provide are sent through **our backend proxy** to the **Google Maps Platform**, and the result is returned to you. We use this only to fulfil your request and to count usage against your plan's quota; we do not build a profile from it.
+
+**Data processed by our backend (Supabase).** To operate subscriptions, quotas, anti-abuse protection, and expiry notifications, our backend processes the following. **This data is pseudonymous — our backend never learns your name, email, or Google account identity:**
+
+- **An anonymous device account ID** automatically created for your device (used to authorise requests to our backend).
+- **A pseudonymous device identifier** — a one-way **SHA-256 hash** derived from your Android device ID. It is used to enforce free-tier quotas and prevent abuse. We cannot reverse it to identify your device.
+- **A push notification token** (Firebase Cloud Messaging), so we can notify your device when a subscription expires (see Section 5).
+- **Your Google Play purchase token and subscription status**, used to verify and maintain your entitlement. Payment details are handled entirely by Google; we never see them.
+- **A Google Play Integrity attestation**, used to confirm the request comes from a genuine, untampered app and device (anti-abuse).
+- **Usage counts** for metered map features, to enforce daily quotas.
+
+**Problem reports.** If you submit a report through the in-App "Feedback" form, we receive the **message you write** plus **diagnostic information** shown to you before sending (app version, device model, Android version, language, subscription status, and install source). **The form does not collect any contact information (email or phone).** Because we have no way to reply, reports are used only to diagnose and improve the App.
 
 ### 3. Third-Party Services
 
-The App uses the following third-party services that may collect data governed by their own privacy policies:
+The App uses the following third-party services, which may process data governed by their own privacy policies:
 
-- **Google Maps Platform** — map display & geocoding — https://policies.google.com/privacy
-- **Google AdMob** — advertising (banner, interstitial, app open). AdMob may collect advertising ID, approximate location (IP-based), device information, and ad interaction events — https://policies.google.com/technologies/ads
-- **Google Play Billing** — subscription payments handled entirely by Google; we never see your payment details — https://policies.google.com/privacy
-- **User Messaging Platform (UMP)** — consent management for ads
+- **Google Maps Platform** — real-road routing, elevation, and place autocomplete for premium features — https://policies.google.com/privacy
+- **Google AdMob** — advertising (banner, interstitial, app-open). AdMob may collect advertising ID, approximate location (IP-based), device information, and ad-interaction events — https://policies.google.com/technologies/ads
+- **Google Play Billing** — subscription payments, handled entirely by Google; we never see your payment details — https://policies.google.com/privacy
+- **Google Play Integrity API** — verifies the app/device is genuine to prevent abuse — https://policies.google.com/privacy
+- **Firebase Cloud Messaging** — delivers subscription-expiry push notifications — https://firebase.google.com/support/privacy
+- **Supabase** — our backend hosting and database provider (stores the pseudonymous data listed in Section 2) — https://supabase.com/privacy
+- **User Messaging Platform (UMP)** — consent management for advertising
 
 ### 4. Advertising
-The App displays ads via Google AdMob in the free tier. AdMob may use your advertising ID and IP-based location to serve personalized ads. You can opt out of personalized advertising in your device's settings: **Settings → Google → Ads → Reset / Delete advertising ID**.
+The App displays ads via Google AdMob in the free tier. AdMob may use your advertising ID and IP-based approximate location to serve personalized ads. You can opt out of personalized advertising in your device's settings: **Settings → Google → Ads → Reset / Delete advertising ID**.
 
-### 5. Subscriptions
-A paid subscription removes ads. Subscriptions are processed by Google Play Billing. Subscription management, cancellation, and refunds are handled through your Google Play account.
+### 5. Push Notifications
+The App registers a Firebase Cloud Messaging token so we can promptly notify your device — and stop an active mock-location session — when your subscription ends. The token is stored against your anonymous device account ID and is not used for marketing.
 
-### 6. Children's Privacy
+### 6. Subscriptions
+A paid subscription (**EzMockGeo Premium**) removes ads and unlocks premium features such as real-road route planning, path shapes, additional route waypoints, the administrative-district coordinate library, and data backup / restore. Subscriptions are processed by Google Play Billing. Subscription management, cancellation, and refunds are handled through your Google Play account.
+
+### 7. Children's Privacy
 The App is not directed to children under 13. We do not knowingly collect personal information from children under 13.
 
-### 7. Data Retention
-Because we do not operate a server, **we retain no personal data**. Any cached data (such as recent searches) is stored only on your device and removed when you uninstall the App.
+### 8. Data Retention
+We keep the pseudonymous data in Section 2 only for as long as needed to operate subscriptions, quotas, anti-abuse protection, and expiry notifications. Quota counters reset on their period. Locally stored data (saved routes, recent searches, preferences) stays only on your device and is removed when you uninstall the App. Because our backend never holds your name, email, or Google account, the data we retain cannot on its own identify you.
 
-### 8. Your Rights
+### 9. Your Rights
 You may:
 - Revoke location permission at any time via Android Settings
 - Reset your advertising ID via Android Settings
 - Cancel your subscription via Google Play
 - Uninstall the App to remove all locally stored data
+- Request deletion of the pseudonymous backend data associated with your device by contacting us at the address below
 
-### 9. Changes
-We may update this Privacy Policy from time to time. Material changes will be announced through the App or this URL. Your continued use of the App after changes means you accept the updated Policy.
+### 10. Changes
+We may update this Privacy Policy from time to time. Material changes will be announced through the App or this URL, and the effective date above will be updated. Your continued use of the App after changes means you accept the updated Policy.
 
-### 10. Contact
+### 11. Contact
 For questions about this Privacy Policy, contact: **spinmove.cc+ezmockgeo@gmail.com**
 
 ---
@@ -58,48 +76,66 @@ For questions about this Privacy Policy, contact: **spinmove.cc+ezmockgeo@gmail.
 ## 繁體中文
 
 ### 1. 簡介
-本隱私權政策說明 **EzMockGeo**(以下稱「本應用程式」、「我們」)在您使用本 Android 應用程式時如何處理您的資訊。我們致力於保護您的隱私。使用本應用程式即代表您同意以下做法。
+本隱私權政策說明 **EzMockGeo**(以下稱「本應用程式」、「我們」)在您使用本 Android 應用程式時如何處理您的資訊。我們致力於盡量少收集資料,並對所收集的內容保持透明。使用本應用程式即代表您同意以下做法。
 
 ### 2. 我們收集的資訊
 
-**裝置位置(真實 GPS)。** 本應用程式**僅在您的裝置本機**讀取裝置真實位置,用以將地圖置中於目前位置。我們**不會傳輸、儲存或分享**此資料。
+**裝置位置(真實 GPS)。** 本應用程式**僅在您的裝置本機**讀取裝置真實位置,用以將地圖置中於目前位置。您的真實 GPS 位置我們**不會傳輸、儲存或分享**。
 
-**您選取或搜尋的地點。** 當您在搜尋列輸入地址或座標時,您的輸入會傳送至 **Google Maps Geocoding API** 以解析為地點座標。此資料由 Google 依其隱私權政策處理。
+**模擬位置座標。** 您所選擇要模擬的座標**僅在裝置本機套用**,用以對其他應用程式提供模擬位置。您儲存的路線、最近點位與偏好設定**僅儲存於您的裝置**,並於您解除安裝本應用程式時一併移除。
 
-**模擬位置座標。** 您所選擇要模擬的座標**僅在裝置本機使用**,用以對其他應用程式提供模擬位置。此資料不會傳送給我們。
+**地址搜尋。** 當您搜尋地址時,查詢由您裝置的**內建 Android 地理編碼器**(Google Play 服務的系統功能)處理,我們**不會收到您的搜尋文字**。
 
-**我們不營運任何伺服器。** 本應用程式沒有後端;我們不在自己的基礎設施上收集任何個人資料。
+**訂閱版路徑規劃與地點建議。** 當您使用需要地圖資料的訂閱功能——真實道路路徑規劃、路徑形狀、海拔或地點名稱自動完成——您提供的座標或地點文字會經由**我們的後端代理**傳送至 **Google Maps Platform**,並將結果回傳給您。我們僅用於完成您的請求並計入您方案的用量配額,不會據此建立任何個人剖析檔。
+
+**由我方後端(Supabase)處理的資料。** 為了運作訂閱、配額、防濫用機制與到期通知,我方後端會處理以下資料。**這些資料屬假名化資料——我方後端從不知道您的姓名、電子郵件或 Google 帳號身分:**
+
+- **一組匿名的裝置帳號 ID**,為您的裝置自動建立(用於授權向我方後端發出的請求)。
+- **一組假名化的裝置識別碼**——由您的 Android 裝置 ID 經**單向 SHA-256 雜湊**而來,用於落實免費方案配額與防止濫用。我們無法反推此值來辨識您的裝置。
+- **一組推播通知 token**(Firebase Cloud Messaging),使我們能在訂閱到期時通知您的裝置(見第 5 節)。
+- **您的 Google Play 購買憑證與訂閱狀態**,用於驗證並維護您的權益。付款細節完全由 Google 處理,我們絕不會看到。
+- **一組 Google Play Integrity 驗證**,用以確認請求來自真實、未經竄改的應用程式與裝置(防濫用)。
+- **計量地圖功能的用量計數**,用以落實每日配額。
+
+**問題回報。** 若您透過 App 內「問題回報」表單送出回報,我們會收到您**填寫的訊息**,以及送出前已在畫面上明示的**診斷資訊**(App 版本、裝置型號、Android 版本、語言、訂閱狀態與安裝來源)。**此表單不收集任何聯絡方式(電子郵件或電話)。** 由於我們無從回覆,回報僅用於診斷與改善本應用程式。
 
 ### 3. 第三方服務
 
-本應用程式使用以下第三方服務,其資料蒐集行為受各自隱私權政策規範:
+本應用程式使用以下第三方服務,其資料處理行為受各自隱私權政策規範:
 
-- **Google Maps Platform** — 地圖顯示與地理編碼 — https://policies.google.com/privacy
+- **Google Maps Platform** — 訂閱功能的真實道路路徑規劃、海拔與地點自動完成 — https://policies.google.com/privacy
 - **Google AdMob** — 廣告(橫幅、插頁式、開屏)。AdMob 可能蒐集廣告 ID、約略位置(基於 IP)、裝置資訊與廣告互動事件 — https://policies.google.com/technologies/ads
 - **Google Play Billing** — 訂閱付款,完全由 Google 處理;我們不會看到您的付款細節 — https://policies.google.com/privacy
+- **Google Play Integrity API** — 驗證應用程式/裝置為真實,以防止濫用 — https://policies.google.com/privacy
+- **Firebase Cloud Messaging** — 傳送訂閱到期推播通知 — https://firebase.google.com/support/privacy
+- **Supabase** — 我方後端代管與資料庫服務供應商(儲存第 2 節所列之假名化資料) — https://supabase.com/privacy
 - **User Messaging Platform (UMP)** — 廣告同意管理
 
 ### 4. 廣告
-本應用程式於免費版顯示 Google AdMob 廣告。AdMob 可能使用您的廣告 ID 與 IP 約略位置以投放個人化廣告。您可以在裝置設定中關閉個人化廣告:**設定 → Google → 廣告 → 重設 / 刪除廣告 ID**。
+本應用程式於免費版顯示 Google AdMob 廣告。AdMob 可能使用您的廣告 ID 與基於 IP 的約略位置以投放個人化廣告。您可以在裝置設定中關閉個人化廣告:**設定 → Google → 廣告 → 重設 / 刪除廣告 ID**。
 
-### 5. 訂閱
-付費訂閱可移除廣告。訂閱由 Google Play Billing 處理。訂閱管理、取消與退款皆透過您的 Google Play 帳號辦理。
+### 5. 推播通知
+本應用程式會註冊一組 Firebase Cloud Messaging token,以便在您的訂閱結束時即時通知您的裝置,並停止進行中的模擬定位工作。此 token 對應您的匿名裝置帳號 ID 儲存,不用於行銷。
 
-### 6. 兒童隱私
+### 6. 訂閱
+付費訂閱(**EzMockGeo Premium**)可移除廣告,並解鎖訂閱功能,例如真實道路路徑規劃、路徑形狀、額外路線中繼點、行政區座標庫,以及資料備份 / 還原。訂閱由 Google Play Billing 處理。訂閱管理、取消與退款皆透過您的 Google Play 帳號辦理。
+
+### 7. 兒童隱私
 本應用程式並非針對 13 歲以下兒童設計。我們不會主動蒐集 13 歲以下兒童的個人資訊。
 
-### 7. 資料保留
-由於我們不營運伺服器,**我們不保留任何個人資料**。任何快取資料(例如最近搜尋)僅儲存於您的裝置上,於您解除安裝本應用程式時一併移除。
+### 8. 資料保留
+我們僅在運作訂閱、配額、防濫用機制與到期通知所需的期間內,保留第 2 節所述之假名化資料。配額計數會於其週期重設。本機儲存的資料(儲存的路線、最近搜尋、偏好設定)僅存於您的裝置,並於您解除安裝時移除。由於我方後端從不持有您的姓名、電子郵件或 Google 帳號,我們保留的資料本身無法辨識您的身分。
 
-### 8. 您的權利
+### 9. 您的權利
 您可以:
 - 隨時透過 Android 設定撤回位置權限
 - 透過 Android 設定重設廣告 ID
 - 透過 Google Play 取消訂閱
 - 解除安裝本應用程式以移除所有本機儲存的資料
+- 透過下方聯絡方式,要求刪除與您裝置相關的假名化後端資料
 
-### 9. 變更
-我們可能不時更新本隱私權政策。重大變更將透過本應用程式或本網址公告。您在變更後繼續使用本應用程式即代表您接受更新後的政策。
+### 10. 變更
+我們可能不時更新本隱私權政策。重大變更將透過本應用程式或本網址公告,並更新上方生效日期。您在變更後繼續使用本應用程式即代表您接受更新後的政策。
 
-### 10. 聯絡方式
+### 11. 聯絡方式
 如對本隱私權政策有任何疑問,請聯絡:**spinmove.cc+ezmockgeo@gmail.com**

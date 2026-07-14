@@ -1,6 +1,6 @@
 # Terms of Service / 服務條款
 
-**Effective date / 生效日期:** May 15, 2026 / 2026 年 5 月 15 日
+**Effective date / 生效日期:** July 14, 2026 / 2026 年 7 月 14 日
 
 ---
 
@@ -27,15 +27,15 @@ We disclaim any liability for misuse of the App.
 ### 5. Subscriptions
 
 - **Plan:** EzMockGeo Premium
-- **Price:** NT$ 90 / month (subject to change with prior notice)
-- **Billing:** Charged via Google Play at the start of each billing period and auto-renews unless cancelled at least 24 hours before renewal.
-- **Cancellation:** Manage and cancel through your Google Play account.
+- **Price:** NT$179 / month, or NT$990 / year (prices may change with prior notice)
+- **Billing:** Charged via Google Play at the start of each billing period and auto-renews unless cancelled at least 24 hours before the renewal date.
+- **Cancellation:** Manage and cancel through your Google Play account. Cancellation stops future renewals; the current paid period remains active until its end.
 - **Refunds:** Handled per Google Play's refund policy.
 
-The premium subscription removes advertising; all other functionality is identical to the free tier.
+The premium subscription removes advertising and unlocks premium features, which currently include real-road route planning, path shapes, additional route waypoints, the administrative-district coordinate library, and data backup / restore. The specific set of premium features may evolve over time.
 
 ### 6. Third-Party Services
-The App relies on Google Maps, Google AdMob, Google Play Billing, and UMP. Their respective terms apply to your use of those services.
+The App relies on Google Maps Platform, Google AdMob, Google Play Billing, Google Play Integrity, Firebase Cloud Messaging, Supabase (backend hosting), and UMP. Their respective terms apply to your use of those services.
 
 ### 7. Disclaimer of Warranties
 The App is provided "as is", without warranties of any kind, express or implied, including merchantability, fitness for a particular purpose, or non-infringement. We do not guarantee that mock location will work on every device, Android version, or third-party app.
@@ -50,7 +50,7 @@ We may suspend or terminate your access to the App if you violate these Terms. Y
 These Terms are governed by the laws of Taiwan (R.O.C.). Any dispute shall be resolved in the Taipei District Court of Taiwan as the court of first instance.
 
 ### 11. Changes
-We may update these Terms from time to time. Continued use of the App after changes means you accept the updated Terms.
+We may update these Terms from time to time, and the effective date above will be updated. Continued use of the App after changes means you accept the updated Terms.
 
 ### 12. Contact
 **spinmove.cc+ezmockgeo@gmail.com**
@@ -80,15 +80,15 @@ We may update these Terms from time to time. Continued use of the App after chan
 ### 5. 訂閱
 
 - **方案:** EzMockGeo Premium
-- **價格:** 新台幣 90 元 / 月(如有調整將事前通知)
-- **計費:** 由 Google Play 於每個計費週期起始扣款,除非於到期前 24 小時取消否則自動續訂。
-- **取消:** 透過您的 Google Play 帳號管理與取消。
+- **價格:** 新台幣 179 元 / 月,或新台幣 990 元 / 年(如有調整將事前通知)
+- **計費:** 由 Google Play 於每個計費週期起始扣款,除非於到期日前 24 小時取消,否則自動續訂。
+- **取消:** 透過您的 Google Play 帳號管理與取消。取消後將停止後續續訂;當期已付費期間仍持續至期滿。
 - **退款:** 依 Google Play 退款政策辦理。
 
-訂閱會員可移除廣告;其餘功能與免費版相同。
+訂閱會員可移除廣告並解鎖訂閱功能,目前包括真實道路路徑規劃、路徑形狀、額外路線中繼點、行政區座標庫,以及資料備份 / 還原。訂閱功能的具體項目可能隨時間調整。
 
 ### 6. 第三方服務
-本應用程式倚賴 Google Maps、Google AdMob、Google Play Billing 與 UMP。您使用上述服務時,亦受其各自條款規範。
+本應用程式倚賴 Google Maps Platform、Google AdMob、Google Play Billing、Google Play Integrity、Firebase Cloud Messaging、Supabase(後端代管)與 UMP。您使用上述服務時,亦受其各自條款規範。
 
 ### 7. 免責聲明
 本應用程式按「現狀」提供,不提供任何明示或默示之保證,包括但不限於適售性、特定用途適用性或不侵權之擔保。我們不保證模擬定位功能在所有裝置、Android 版本或第三方應用程式上皆能正常運作。
@@ -103,7 +103,7 @@ We may update these Terms from time to time. Continued use of the App after chan
 本條款受中華民國(台灣)法律管轄,如有任何爭議,以台灣台北地方法院為第一審管轄法院。
 
 ### 11. 變更
-我們可能不時更新本條款。您於變更後繼續使用本應用程式即代表您接受更新後條款。
+我們可能不時更新本條款,並更新上方生效日期。您於變更後繼續使用本應用程式即代表您接受更新後條款。
 
 ### 12. 聯絡方式
 **spinmove.cc+ezmockgeo@gmail.com**
