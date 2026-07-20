@@ -28,7 +28,7 @@ This Privacy Policy describes how **EzMockGeo** ("the App", "we", "us") handles 
 - **A Google Play Integrity attestation**, used to confirm the request comes from a genuine, untampered app and device (anti-abuse).
 - **Usage counts** for metered map features, to enforce daily quotas.
 
-**Optional Google account linking.** If you choose **Google Account Linking** after a successful Google Play subscription, Google and Supabase provide us with your **email address, display name, Google profile identifiers, and basic profile metadata** for authentication. After the Play subscription is successfully linked, our member table stores only your Supabase user ID, email address, and display name. We use this information to manage your member account and let the same linked subscription unlock the plugin version and other devices. We do not sell this information or use it for advertising. Merely choosing a Google account for Google Drive backup is a separate feature and does not create an EzMockGeo member account.
+**Optional Google account linking.** If you choose **Google Account Linking** after a successful Google Play subscription, Google and Supabase provide us with your **email address, display name, Google profile identifiers, profile-picture URL, and basic profile metadata** for authentication. Supabase Auth retains the authentication identity and its provider metadata until the account is deleted. After the Play subscription is successfully linked, our separate member table stores only your Supabase user ID, email address, and display name. We use this information to manage your member account and let the same linked subscription unlock the plugin version and other devices. We do not sell this information or use it for advertising. Merely choosing a Google account for Google Drive backup is a separate feature and does not create an EzMockGeo member account.
 
 **Problem reports.** If you submit a report through the in-App "Feedback" form, we receive the **message you write** plus **diagnostic information** shown to you before sending (app version, device model, Android version, language, subscription status, and install source). **The form does not collect any contact information (email or phone).** Because we have no way to reply, reports are used only to diagnose and improve the App.
 
@@ -104,7 +104,7 @@ For questions about this Privacy Policy, contact: **spinmove.cc+ezmockgeo@gmail.
 - **一組 Google Play Integrity 驗證**,用以確認請求來自真實、未經竄改的應用程式與裝置(防濫用)。
 - **計量地圖功能的用量計數**,用以落實每日配額。
 
-**選用的 Google 帳號綁定。** 當您在成功訂閱 Google Play 後選擇「Google 帳號綁定」,Google 與 Supabase 會提供您的**電子郵件地址、顯示名稱、Google 個人資料識別資訊與基本個人資料中繼資料**,用於驗證身分。Play 訂閱成功綁定後,我方會員資料表僅儲存 Supabase user ID、電子郵件地址與顯示名稱。這些資料用於管理會員帳戶,並讓同一筆已綁定訂閱可在 plugin 版本與其他裝置驗證權益。我們不會出售這些資訊,也不會將其用於廣告。僅因 Google Drive 備份而選擇 Google 帳號屬於另一項功能,不會建立 EzMockGeo 會員帳戶。
+**選用的 Google 帳號綁定。** 當您在成功訂閱 Google Play 後選擇「Google 帳號綁定」,Google 與 Supabase 會提供您的**電子郵件地址、顯示名稱、Google 個人資料識別資訊、個人頭像網址與基本個人資料中繼資料**,用於驗證身分。Supabase Auth 會保留驗證身分及其 provider 中繼資料,直到帳戶被刪除。Play 訂閱成功綁定後,我方另外建立的會員資料表僅儲存 Supabase user ID、電子郵件地址與顯示名稱。這些資料用於管理會員帳戶,並讓同一筆已綁定訂閱可在 plugin 版本與其他裝置驗證權益。我們不會出售這些資訊,也不會將其用於廣告。僅因 Google Drive 備份而選擇 Google 帳號屬於另一項功能,不會建立 EzMockGeo 會員帳戶。
 
 **問題回報。** 若您透過 App 內「問題回報」表單送出回報,我們會收到您**填寫的訊息**,以及送出前已在畫面上明示的**診斷資訊**(App 版本、裝置型號、Android 版本、語言、訂閱狀態與安裝來源)。**此表單不收集任何聯絡方式(電子郵件或電話)。** 由於我們無從回覆,回報僅用於診斷與改善本應用程式。
 
